@@ -2,7 +2,7 @@
 
 A responsive web app that shows **real-time weather for any city worldwide** by integrating a third-party weather REST API. Built with **JavaScript, HTML and Tailwind CSS**.
 
-🔗 **Live demo:** https://YOUR-GITHUB-USERNAME.github.io/vatavaran/
+🔗 **Live demo:** https://geetika95-tyagi.github.io/vatavaran/
 
 ## Features
 
@@ -49,4 +49,4 @@ favicon.svg
 
 ## Author
 
-**Geetika Tyagi**
+**Geetika Tyagi** · [GitHub](https://github.com/Geetika95-Tyagi)
