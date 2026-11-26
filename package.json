@@ -1,0 +1,15 @@
+{
+  "name": "vatavaran",
+  "version": "1.0.0",
+  "description": "Vatavaran - a responsive real-time weather forecast web app built with JavaScript, HTML and Tailwind CSS.",
+  "private": true,
+  "scripts": {
+    "build": "tailwindcss -i ./src/input.css -o ./css/style.css --minify",
+    "dev": "tailwindcss -i ./src/input.css -o ./css/style.css --watch"
+  },
+  "author": "Geetika Tyagi <geetikatyagi9415@gmail.com>",
+  "license": "MIT",
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  }
+}
